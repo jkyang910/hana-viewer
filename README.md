@@ -6,7 +6,9 @@
 
 ## 다운로드
 
-**[📥 최신 버전 받기 (APK)](https://github.com/jkyang910/hana-viewer/releases/latest/download/HANA-Viewer.apk)**
+**[📥 최신 버전 받기 (APK)](https://github.com/jkyang910/hana-viewer/raw/main/HANA-Viewer.apk)**
+
+현재 버전: 1.2.5 (2026-12-14)
 
 ## 설치 방법
 
